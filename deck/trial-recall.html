@@ -359,6 +359,11 @@ kbd{
         }
       }
     }catch(e){}
+    /* Some older cards used app.notion.com/p/<id> urls; cards now use the
+       app.notion.com/<id> form Notion returns, so carry those stars over. */
+    var P="app.notion.com/p/";
+    for(var u in S.stars) if(u.indexOf(P)>=0){ S.stars[u.replace(P,"app.notion.com/")]=S.stars[u]; delete S.stars[u]; }
+    S.order=S.order.map(function(u){ return typeof u==="string"?u.replace(P,"app.notion.com/"):u; });
     return migrateStars();
   }
   /* v1 keyed stars by trial name; carry them over once we know the deck */
