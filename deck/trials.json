@@ -1542,7 +1542,7 @@
         "✅ 7-yr 85.1% vs 77.2% — HR 0.64 (0.49–0.85); 5-yr 86.6% vs 81.7%, P=0.002"
       ]
     ],
-    "takeaway": "Adding perioperative pembrolizumab to neoadjuvant chemotherapy improved pCR, EFS and OS in stage II–III TNBC, making it standard of care. The benefit held regardless of PD-L1 status — unlike metastatic KEYNOTE-355, where benefit was confined to CPS ≥10.",
+    "takeaway": "Adding perioperative pembrolizumab to neoadjuvant chemotherapy improved pCR, EFS and OS in stage II–III TNBC, making it standard of care. The benefit held regardless of PD-L1 status — unlike metastatic KEYNOTE-355, where benefit was confined to CPS ≥10. PLANeT (pembrolizumab 50 mg Q6W ×3) reported a pCR (ypT0N0) of ~54%.",
     "url": "https://app.notion.com/3d8127970a6281699c2bed39b7947074"
   },
   {
@@ -4019,7 +4019,7 @@
     "biomarker": null,
     "setting": "1L",
     "n": 743,
-    "population": "Advanced HCC, Child-Pugh A; macrovascular invasion 30%.",
+    "population": "Advanced HCC, Child-Pugh A; MVI 30%.",
     "treatment": "Nivolumab (n=371) vs sorafenib (n=372)",
     "tx": [
       "ICI"
@@ -4909,7 +4909,7 @@
         "✅ 33.6 vs 15.9 mo — HR 0.47, P<0.001"
       ]
     ],
-    "takeaway": "EV-pembrolizumab roughly halved the hazard of progression and death versus platinum chemotherapy in first-line advanced urothelial carcinoma, across both cisplatin-eligible and -ineligible patients, and is the current standard of care.",
+    "takeaway": "EV-pembrolizumab roughly halved the hazard of progression and death versus platinum chemotherapy in first-line advanced urothelial carcinoma, and is the current standard of care.",
     "url": "https://app.notion.com/2ba127970a6280d3befbf406e7b94126"
   },
   {
@@ -5312,11 +5312,11 @@
         "74% vs 55%; DoR 18.1 vs 14.9 mo"
       ],
       [
-        "PFS (co-1°)",
+        "PFS",
         "✅ 6.9 vs 4.3 mo — HR 0.65 (0.53–0.81), P=0.001"
       ],
       [
-        "OS (co-1°)",
+        "OS",
         "✅ 19.2 vs 13.4 mo — HR 0.66 (0.52–0.85), P=0.0009"
       ]
     ],
@@ -8701,7 +8701,7 @@
     "setting": "1L",
     "n": null,
     "population": "Treatment-naive unresectable stage III or IV melanoma; prior (neo)adjuvant therapy allowed if completed ≥6 months; active CNS mets excluded. BRAF-mutant 38%.",
-    "treatment": "Relatlimab 160 mg + nivolumab 480 mg vs nivolumab 480 mg, Q4W",
+    "treatment": "Relatlimab 160 mg + nivolumab 480 mg vs nivolumab, Q4W",
     "tx": [
       "ICI"
     ],
@@ -8959,7 +8959,7 @@
         "⚠️ NR vs NR — 26.4% maturity"
       ]
     ],
-    "takeaway": "Adding the AKT inhibitor capivasertib to abiraterone + ADT improved rPFS and secondary endpoints in PTEN-deficient mHSPC, making PTEN loss an actionable selection marker. OS is immature, and the combination adds hyperglycemia, diarrhea and rash.",
+    "takeaway": "Adding the AKT inhibitor capivasertib to abiraterone + ADT improved rPFS and secondary endpoints in PTEN-deficient mHSPC. OS is immature, and the combination adds hyperglycemia, diarrhea and rash.",
     "url": "https://app.notion.com/3df127970a62816c912afde9a859ba8d"
   },
   {
@@ -9898,7 +9898,7 @@
     "setting": "1L",
     "n": null,
     "population": "Chemotherapy-naive mCRPC progressing on ADT; ~90% bone metastases.",
-    "treatment": "Docetaxel 75 mg/m² q3w (D3P) vs docetaxel 30 mg/m² weekly (D1P) vs mitoxantrone q3w (MP), all + prednisone 5 mg BID",
+    "treatment": "Docetaxel 75 mg/m² q3w (D3P) vs docetaxel 30 mg/m² weekly (D1P) vs mitoxantrone q3w (MP), all + prednisolone 5 mg BID",
     "tx": [
       "ChT"
     ],
@@ -10263,7 +10263,7 @@
         "All 23.5 mo; cholangiocarcinoma 24.3 mo"
       ]
     ],
-    "takeaway": "Pembrolizumab produced durable activity (ORR 34.3%) across previously treated MSI-H/dMMR non-colorectal tumours, including cholangiocarcinoma, with OS favourable against historical chemotherapy controls. It underpins the FDA's tumour-agnostic approval for dMMR/MSI-H cancers — but it is single-arm, with no internal comparator.",
+    "takeaway": "Pembrolizumab produced activity (ORR 34.3%) across previously treated MSI-H/dMMR non-colorectal tumours, including cholangiocarcinoma, with OS favourable against historical chemotherapy controls. It underpins the FDA's tumour-agnostic approval for dMMR/MSI-H cancers — but it is single-arm, with no internal comparator.",
     "url": "https://app.notion.com/3e3127970a6281f8a305dd08a10be7cd"
   },
   {
@@ -11254,7 +11254,7 @@
         "72% vs 74%"
       ]
     ],
-    "takeaway": "Adding niraparib to abiraterone/prednisone improved rPFS in HRR-altered mCSPC, moving PARP inhibition into the hormone-sensitive setting. The benefit is concentrated in BRCA carriers (non-BRCA HR 0.81, post hoc), OS is still immature, and anemia and hypertension are the main toxicities.",
+    "takeaway": "Adding niraparib to abiraterone/prednisone improved rPFS in HRR-altered mCSPC. The benefit is concentrated in BRCA carriers (non-BRCA HR 0.81, post hoc), OS is still immature, and anemia and hypertension are the main toxicities.",
     "url": "https://app.notion.com/3e9127970a62816c8285dddba5749b53"
   },
   {
@@ -11403,7 +11403,7 @@
     "cancer": "Endometrial",
     "biomarker": null,
     "setting": "2L / 3L",
-    "n": 52,
+    "n": null,
     "population": "Recurrent/persistent endometrial cancer after 1–2 prior cytotoxic regimens, measurable disease, GOG PS 0–2, no prior VEGF-targeted therapy. Serous 27%, grade 3 71%, 2 prior regimens 37%.",
     "treatment": "Bevacizumab 15 mg/kg IV q3w (single-arm, no control)",
     "tx": [
@@ -11511,7 +11511,7 @@
       ],
       [
         "rPFS by BRCA",
-        "BRCA NR vs 35.1 mo, HR 0.37 (0.22–0.61); non-BRCA NR vs NR, HR 0.57 (0.39–0.82)"
+        "✅ BRCA NR vs 35.1 mo, HR 0.37 (0.22–0.61); ✅ non-BRCA NR vs NR, HR 0.57 (0.39–0.82)"
       ],
       [
         "OS (key 2°, interim)",
@@ -11878,7 +11878,7 @@
         "HR 0.59 (0.46–0.77)"
       ]
     ],
-    "takeaway": "Adding lenvatinib plus pembrolizumab to TACE improved PFS in intermediate-stage, TACE-amenable HCC, but OS — the dual primary endpoint — was not significant at interim, and the trial later announced closure for low likelihood of meeting its OS threshold. Toxicity was heavy, with grade ≥3 TRAEs in 71%.",
+    "takeaway": "Adding lenvatinib plus pembrolizumab to TACE improved PFS in TACE-amenable HCC, but OS — the dual primary endpoint — was not significant at interim, and the trial later announced closure for low likelihood of meeting its OS threshold. Toxicity was heavy, with grade ≥3 TRAEs in 71%.",
     "url": "https://app.notion.com/3eb127970a62815085dffdae0b0384dc"
   },
   {
@@ -11921,7 +11921,7 @@
     "biomarker": null,
     "setting": "1L / 2L",
     "n": null,
-    "population": "G1–2 functional NETs with progression within 1 yr; small intestine 52%, lung 10%, colon 7%. Prior SSA 79%, prior chemo 30%.",
+    "population": "G1–2 functional GI NETs with progression within 1 yr; small intestine 52%, lung 10%, colon 7%. Prior SSA 79%, prior chemo 30%.",
     "treatment": "Everolimus 10 mg PO daily + octreotide LAR 30 mg vs placebo + octreotide LAR 30 mg q28d",
     "tx": [
       "mTORi"
@@ -11944,7 +11944,7 @@
         "2% vs 2%"
       ]
     ],
-    "takeaway": "Adding everolimus to octreotide LAR in functional NETs narrowly missed its primary PFS boundary, so the trial is formally negative. This led to RADIANT-4, which tested everolimus in non-functional NETs.",
+    "takeaway": "Adding everolimus to octreotide LAR in functional GI NETs narrowly missed its primary PFS boundary, so the trial is formally negative. This led to RADIANT-4, which tested everolimus in non-functional NETs.",
     "url": "https://app.notion.com/3e6127970a6281bfb0e7efca494a7602"
   },
   {
@@ -12088,5 +12088,41 @@
     ],
     "takeaway": "Selpercatinib produced high response rates across RET fusion-positive NSCLC and thyroid cancer and RET-mutant MTC, leading to FDA approval in 2020 and a tumour-agnostic approval in September 2022. Colorectal cancer responds less well (ORR 20%, DoR 9.4 mo).",
     "url": "https://app.notion.com/400127970a62812a9535de27b8b3a035"
+  },
+  {
+    "db": "met",
+    "name": "TROPION-Lung01",
+    "year": 2024,
+    "phase": "III",
+    "cancer": "Lung (NSCLC)",
+    "biomarker": "EGFR / ALK (AGA+ subset)",
+    "setting": "2L / 3L",
+    "n": 604,
+    "population": "Previously treated stage IIIB/IIIC/IV NSCLC (N=604). Without actionable genomic alterations (AGA): after platinum + anti-PD-(L)1; AGA-positive: after 1–2 targeted therapies + platinum.",
+    "treatment": "Datopotamab deruxtecan (Dato-DXd) vs docetaxel",
+    "tx": [
+      "ADC",
+      "ChT"
+    ],
+    "endpoints": [
+      [
+        "PFS",
+        "✅ 4.4 vs 3.7 mo — HR 0.75 (0.62–0.91), P=0.004; nonsquamous 5.5 vs 3.6, squamous 2.8 vs 3.9"
+      ],
+      [
+        "OS",
+        "❌ 12.9 vs 11.8 mo — HR 0.94 (0.78–1.14), P=0.530; nonsquamous 14.6 vs 12.3, squamous 7.6 vs 9.4"
+      ],
+      [
+        "ORR",
+        "26.4% vs 12.8%"
+      ],
+      [
+        "DCR",
+        "77.3% vs 64.9%"
+      ]
+    ],
+    "takeaway": "Dato-DXd improved PFS over docetaxel in previously treated NSCLC (HR 0.75), but OS was not significantly better (HR 0.94). The benefit was confined to nonsquamous histology (PFS HR 0.63, OS HR 0.84). TL-05 reported an ORR of 35.8% in AGA-positive NSCLC (EGFR 43.6%).",
+    "url": "https://app.notion.com/41b127970a62816a8546f07efe476fbf"
   }
 ]
