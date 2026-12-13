@@ -1622,16 +1622,12 @@
     "setting": "Peri-OP",
     "n": 344,
     "population": "Cisplatin-INELIGIBLE muscle-invasive bladder cancer, relatively advanced disease.",
-    "treatment": "Enfortumab vedotin + pembrolizumab (perioperative) vs surgery alone",
+    "treatment": "Enfortumab vedotin + pembrolizumab (neoadjuvant EV-P ×3 → surgery → adjuvant EV ×6 + pembro ×14) vs surgery alone",
     "tx": [
       "ICI",
       "ADC"
     ],
     "endpoints": [
-      [
-        "pCR",
-        "✅ 57.1% vs 8.6%"
-      ],
       [
         "EFS (1°)",
         "✅ NR vs 15.7 mo — HR 0.40 (0.28–0.57), P<0.0001"
@@ -1639,9 +1635,13 @@
       [
         "OS",
         "✅ NR vs 41.7 mo — HR 0.50 (0.33–0.74), P=0.0002"
+      ],
+      [
+        "pCR",
+        "✅ 57.1% vs 8.6%"
       ]
     ],
-    "takeaway": "EV + pembrolizumab transforms outcomes in cisplatin-ineligible MIBC — pCR, EFS and OS all dramatically positive. Note the control arm received no chemotherapy at all, which flatters the comparison.",
+    "takeaway": "Perioperative EV + pembrolizumab improved EFS (primary), OS and pCR in cisplatin-ineligible MIBC. Note that the control arm went straight to surgery with no perioperative therapy.",
     "url": "https://app.notion.com/2b7127970a628018be38e257999f0647"
   },
   {
@@ -2055,7 +2055,7 @@
     "biomarker": null,
     "setting": "Peri-OP",
     "n": 1063,
-    "population": "Cisplatin-ELIGIBLE muscle-invasive bladder cancer — relatively earlier disease than KEYNOTE-905.",
+    "population": "Cisplatin-ELIGIBLE muscle-invasive bladder cancer, relatively early disease.",
     "treatment": "Durvalumab + gemcitabine/cisplatin → surgery → durvalumab vs gem/cis → observation",
     "tx": [
       "ICI",
@@ -2063,19 +2063,19 @@
     ],
     "endpoints": [
       [
-        "pCR",
-        "⚠️ 33.8% vs 25.8% — OR 1.30 (1.09–1.56), P=0.004, modest"
-      ],
-      [
         "EFS (1°)",
         "✅ 2-yr 67.8% vs 59.8% — HR 0.68 (0.56–0.82), P<0.001"
+      ],
+      [
+        "pCR (1°)",
+        "⚠️ 33.8% vs 25.8% — HR 1.30 (1.09–1.56), p=0.004"
       ],
       [
         "OS",
         "✅ 2-yr 82.2% vs 75.2% — HR 0.75 (0.59–0.93), P=0.01"
       ]
     ],
-    "takeaway": "Perioperative durvalumab added to gem/cis improves EFS and OS in cisplatin-eligible MIBC. Note the disconnect: big EFS/OS gain but only a modest pCR bump. No OS benefit seen in Asian, T2N0 or PD-L1-high subgroups.",
+    "takeaway": "Perioperative durvalumab added to gemcitabine/cisplatin improved EFS (primary) and OS in cisplatin-eligible MIBC, while the pCR co-primary gain was more modest. No OS benefit was seen in Asian, T2N0 or PD-L1-high subgroups.",
     "url": "https://app.notion.com/2b7127970a6280329272e2cda24a5620"
   },
   {
@@ -8822,7 +8822,7 @@
         "✅ HR 0.79 (0.66–0.95), P=0.01"
       ]
     ],
-    "takeaway": "Adding darolutamide to ADT plus docetaxel improved OS and the key secondary endpoints in mHSPC, making triplet therapy the first-line choice for patients fit for docetaxel. Watch for cardiac disorders as a side effect.",
+    "takeaway": "Adding darolutamide to ADT plus docetaxel improved OS and the other secondary endpoints in mHSPC, making triplet therapy the first-line choice for patients fit for docetaxel. For those unfit for docetaxel, darolutamide + ADT (ARANOTE) still offers an rPFS but not an OS benefit. Side effects to watch: raised ALT and cardiac disorders.",
     "url": "https://app.notion.com/3df127970a628146936fd523264a599b"
   },
   {
@@ -8854,7 +8854,7 @@
         "83.1% vs 63.7%, P<0.001"
       ]
     ],
-    "takeaway": "Adding enzalutamide to ADT in mHSPC improved rPFS, OS and other key secondary endpoints, with benefit regardless of disease burden or prior therapy. The cost is toxicity: hypertension and CNS effects such as fatigue and cognitive decline.",
+    "takeaway": "Adding enzalutamide to ADT in mHSPC improved rPFS, OS and other key secondary endpoints, with benefit regardless of disease burden or prior therapy — though in visceral metastases the CI crossed 1. Side effects: hypertension, CNS effects (fatigue, cognitive decline) and CAD.",
     "url": "https://app.notion.com/3df127970a62814da92dd4b899150518"
   },
   {
@@ -8894,7 +8894,7 @@
         "✅ 33.0 vs 19.8 mo"
       ]
     ],
-    "takeaway": "Adding docetaxel to ADT improved OS and time to castration resistance in mHSPC, with the benefit concentrated in high-volume disease. No benefit was seen in low-volume disease, so volume should guide who receives chemohormonal therapy.",
+    "takeaway": "Adding docetaxel to ADT improved OS and time to castration resistance, with the benefit concentrated in high-volume, synchronous disease. No benefit was seen in low-volume disease, so volume should guide who receives chemohormonal therapy.",
     "url": "https://app.notion.com/3df127970a62813381f6c667f533a52f"
   },
   {
@@ -9040,6 +9040,18 @@
     ],
     "endpoints": [
       [
+        "OS, abiraterone triplet vs doublet (1°)",
+        "✅ NR vs 53 mo — HR 0.75 (95.1% CI 0.59–0.95), P=0.017 (ADT + docetaxel population)"
+      ],
+      [
+        "rPFS, abiraterone triplet vs doublet (1°)",
+        "✅ 54 vs 24 mo — HR 0.50 (99.9% CI 0.34–0.71), P<0.0001"
+      ],
+      [
+        "OS by volume, abiraterone",
+        "✅ High-volume HR 0.72 (0.55–0.95), P=0.019; ⚠️ low-volume HR 0.83 (0.50–1.39), P=0.66 (immature)"
+      ],
+      [
         "rPFS, low-volume, RT + AAP vs AAP (1°)",
         "✅ 90 vs 53 mo — HR 0.65 (99.9% CI 0.36–1.19), P=0.019"
       ],
@@ -9048,15 +9060,11 @@
         "❌ 36 vs 31 mo — HR 1.08 (99.9% CI 0.65–1.80), P=0.61"
       ],
       [
-        "rPFS, ITT, RT + AAP vs AAP",
-        "❌ HR 0.84 (99.9% CI 0.59–1.20), P=0.11"
-      ],
-      [
-        "OS (1°), ITT, pooled RT vs no RT",
+        "OS, ITT, pooled RT vs no RT (1°)",
         "❌ HR 0.98 (0.83–1.14), P=0.75"
       ]
     ],
-    "takeaway": "Adding prostate RT improved rPFS only in one scenario — combined with abiraterone in low-volume de novo mHSPC — and RT delayed progression to castration resistance. There was no overall OS benefit from adding RT.",
+    "takeaway": "Abiraterone added to ADT + docetaxel improved OS and rPFS — the first trial to show an OS benefit from a triplet in de novo mHSPC, driven by high-volume disease and not yet significant in low-volume disease. Adding prostate RT improved rPFS only alongside abiraterone in low-volume disease, gave no overall OS benefit, but delayed castration resistance.",
     "url": "https://app.notion.com/3df127970a62815f993fe034745a3ebd"
   },
   {
@@ -9083,7 +9091,7 @@
         "⚠️ HR 1.10 (0.99–1.23) vs boundary 1.2 — statistically inconclusive; intermittent cannot be called significantly inferior, nor non-inferior"
       ]
     ],
-    "takeaway": "Intermittent ADT looked close to continuous ADT in mHSPC, but non-inferiority was not statistically demonstrated. Continuous ADT therefore remained the standard of care.",
+    "takeaway": "Intermittent ADT looked close to continuous ADT in mHSPC, but non-inferiority was not statistically met, so continuous ADT remained the standard of care for survival. Intermittent ADT was better for quality of life.",
     "url": "https://app.notion.com/3df127970a6281ac96c9cd8bb88e7fd6"
   },
   {
@@ -11052,7 +11060,7 @@
     ],
     "endpoints": [
       [
-        "EFS",
+        "EFS (1°)",
         "✅ 2-yr 79.4% vs 66.2%; mEFS NR vs 48.5 mo — HR 0.53 (0.41–0.70), P<0.001"
       ],
       [
@@ -11068,7 +11076,7 @@
         "HR 0.50 (0.36–0.70)"
       ]
     ],
-    "takeaway": "EV-pembrolizumab improved EFS, OS and pCR over cisplatin-gemcitabine neoadjuvant chemotherapy — the first non-platinum regimen to beat cisplatin-based NAC. Together with KEYNOTE-905, it supports perioperative EV-pembrolizumab regardless of cisplatin eligibility. Caveats: the control arm had no perioperative ICI (cf. NIAGARA), and EV-pembrolizumab brought more AEs and longer treatment.",
+    "takeaway": "EV-pembrolizumab improved EFS (primary), OS and pCR over neoadjuvant cisplatin-gemcitabine — the first non-platinum regimen to beat cisplatin-based NAC. Together with EV-303 (KEYNOTE-905), it supports perioperative EV-pembrolizumab regardless of cisplatin eligibility. Unlike EV-303, the control arm here did receive gemcitabine-cisplatin.",
     "url": "https://app.notion.com/3ee127970a628136a978d7291c7bfd01"
   },
   {
@@ -12124,5 +12132,345 @@
     ],
     "takeaway": "Dato-DXd improved PFS over docetaxel in previously treated NSCLC (HR 0.75), but OS was not significantly better (HR 0.94). The benefit was confined to nonsquamous histology (PFS HR 0.63, OS HR 0.84). TL-05 reported an ORR of 35.8% in AGA-positive NSCLC (EGFR 43.6%).",
     "url": "https://app.notion.com/41b127970a62816a8546f07efe476fbf"
+  },
+  {
+    "db": "met",
+    "name": "A-DREAM",
+    "year": 2026,
+    "phase": "II",
+    "cancer": "Prostate",
+    "biomarker": null,
+    "setting": "1L",
+    "n": 78,
+    "population": "Exceptional responders with mHSPC: PSA <0.2 ng/mL after 18–24 mo of ADT plus ≥12 mo of an ARPI. High-volume (CHAARTED) disease 35.1%; prior RT to metastatic sites 29.5%.",
+    "treatment": "Stop ADT + ARPI (single arm, no control); restart on PSA ≥5 ng/mL, radiographic change or symptoms",
+    "tx": [
+      "ARPI",
+      "Endocrine"
+    ],
+    "endpoints": [
+      [
+        "Treatment-free + testosterone recovery at 18 mo (1°)",
+        "✅ 41.0% (32/78) vs prespecified null 30% — 80% CI 33.5–48.9%, 1-sided P=0.025"
+      ],
+      [
+        "Testosterone recovery, any",
+        "66.7% (52/78)"
+      ],
+      [
+        "High-volume disease → retreatment",
+        "⚠️ HR 3.05 (1.60–5.81)"
+      ]
+    ],
+    "takeaway": "In men with mHSPC who reach an exceptional PSA response on ADT plus an ARPI, stopping treatment kept 41% treatment-free with testosterone recovery at 18 months, meeting the primary endpoint. It is the first prospective trial showing that ADT/ARPI interruption is feasible after a deep response. High-volume disease predicted the need to restart treatment (HR 3.05).",
+    "url": "https://app.notion.com/434127970a628131b74fd4c7120350ba"
+  },
+  {
+    "db": "early",
+    "name": "ABC Meta-Analysis (platinum-based NAC)",
+    "year": 2003,
+    "phase": "Meta",
+    "cancer": "UC (MIBC)",
+    "biomarker": null,
+    "setting": "Neoadjuvant",
+    "n": 2688,
+    "population": "Individual-patient-data meta-analysis of MIBC patients from 11 randomized trials of platinum-based neoadjuvant chemotherapy, including SWOG-8710 and BA06 30894.",
+    "treatment": "Platinum-based combination chemotherapy (e.g. MVAC, CMV) + local therapy vs local therapy alone",
+    "tx": [
+      "ChT"
+    ],
+    "endpoints": [
+      [
+        "OS",
+        "✅ 5-yr 50% vs 45% (+5% absolute) — HR 0.86 (0.77–0.95)"
+      ],
+      [
+        "Single-agent platinum",
+        "❌ No OS benefit"
+      ]
+    ],
+    "takeaway": "Platinum-based combination neoadjuvant chemotherapy improves OS in MIBC by an absolute 5% at 5 years. This is the evidence that established cisplatin-based combination NAC before cystectomy as standard of care in cisplatin-eligible patients. The benefit is specific to combination regimens (e.g. MVAC, CMV, GC); single-agent platinum gave no survival benefit.",
+    "url": "https://app.notion.com/434127970a62813b84b5e56b84bd1282"
+  },
+  {
+    "db": "early",
+    "name": "BA06 30894 (EORTC-MRC)",
+    "year": 2011,
+    "phase": "III",
+    "cancer": "UC (MIBC)",
+    "biomarker": null,
+    "setting": "Neoadjuvant",
+    "n": 976,
+    "population": "MIBC patients who were candidates for definitive local therapy (cystectomy and/or radiotherapy).",
+    "treatment": "Neoadjuvant CMV ×3 → cystectomy and/or RT vs local therapy alone",
+    "tx": [
+      "ChT"
+    ],
+    "endpoints": [
+      [
+        "OS",
+        "✅ 10-yr 36% vs 30% — HR 0.84 (0.72–0.99), p=0.037"
+      ],
+      [
+        "OS, initial 1999 report",
+        "⚠️ HR 0.85 (0.71–1.02), p=0.075 (NS)"
+      ]
+    ],
+    "takeaway": "Neoadjuvant CMV gave a durable OS benefit (10-yr OS 36% vs 30%) whichever definitive local therapy followed, cystectomy or radiotherapy. The caveat is that significance came only with long-term follow-up (median 8 years); the initial 1999 report was not significant.",
+    "url": "https://app.notion.com/434127970a6281419ef8d05d60a0e726"
+  },
+  {
+    "db": "early",
+    "name": "BC2001",
+    "year": 2012,
+    "phase": "III",
+    "cancer": "UC (MIBC)",
+    "biomarker": null,
+    "setting": "Other",
+    "n": 360,
+    "population": "MIBC treated with bladder-sparing radiotherapy, in patients not candidates for, or declining, radical cystectomy.",
+    "treatment": "Chemoradiotherapy (5-FU + mitomycin C + RT) vs RT alone",
+    "tx": [
+      "ChT",
+      "RT"
+    ],
+    "endpoints": [
+      [
+        "Loco-regional DFS",
+        "✅ 2-yr 67% vs 54% — HR 0.68 (0.48–0.96), P=0.03"
+      ],
+      [
+        "OS",
+        "⚠️ 5-yr 48% vs 35% — HR 0.82 (0.63–1.09), P=0.16"
+      ]
+    ],
+    "takeaway": "Adding 5-FU/mitomycin C to radiotherapy improved loco-regional DFS and established chemoradiotherapy over RT alone for bladder preservation. OS showed only a non-significant trend, and the trial was underpowered for OS.",
+    "url": "https://app.notion.com/433127970a6281fcb596c2a0d87654bb"
+  },
+  {
+    "db": "early",
+    "name": "ENERGIZE (CA017-078)",
+    "year": 2026,
+    "phase": "III",
+    "cancer": "UC (MIBC)",
+    "biomarker": "ctDNA",
+    "setting": "Peri-OP",
+    "n": 861,
+    "population": "Cisplatin-eligible, clinically node-negative MIBC (cT2–T4aN0M0).",
+    "treatment": "Nivolumab + gemcitabine/cisplatin → nivolumab vs gemcitabine/cisplatin",
+    "tx": [
+      "ICI",
+      "ChT"
+    ],
+    "endpoints": [
+      [
+        "pCR (co-1°)",
+        "❌ 39.1% vs 29.6% — OR 1.54 (99.91% CI 0.88–2.69), NS"
+      ],
+      [
+        "EFS (co-1°)",
+        "❌ HR 0.94 (95.74% CI 0.71–1.25), p=0.6697"
+      ],
+      [
+        "OS",
+        "⏳ Not yet mature at this readout"
+      ]
+    ],
+    "takeaway": "Adding nivolumab to perioperative gemcitabine/cisplatin met neither co-primary endpoint: pCR and EFS were both non-significant (EFS HR 0.94). It is a negative trial for perioperative nivolumab-chemotherapy in cisplatin-eligible MIBC.",
+    "url": "https://app.notion.com/434127970a6281a0bb3ee03dec769bd6"
+  },
+  {
+    "db": "early",
+    "name": "KEYNOTE-057",
+    "year": 2021,
+    "phase": "II",
+    "cancer": "UC (NMIBC)",
+    "biomarker": null,
+    "setting": "Other",
+    "n": 96,
+    "population": "BCG-unresponsive high-risk NMIBC with CIS (± papillary tumours), ineligible for or declining radical cystectomy.",
+    "treatment": "Pembrolizumab 200 mg IV q3w (single arm, no comparator)",
+    "tx": [
+      "ICI"
+    ],
+    "endpoints": [
+      [
+        "CR at 3 mo (1°)",
+        "✅ 41% (31–51)"
+      ]
+    ],
+    "takeaway": "Pembrolizumab produced a modest 41% complete-response rate at 3 months in BCG-unresponsive CIS, and the row records it as the first ICI approved in this setting (FDA 2020). Caveats: 7% discontinued for pneumonitis, and durability is inferior to newer agents.",
+    "url": "https://app.notion.com/433127970a6281c99857e41f1a41b01d"
+  },
+  {
+    "db": "early",
+    "name": "KEYNOTE-866",
+    "year": 2026,
+    "phase": "III",
+    "cancer": "UC (MIBC)",
+    "biomarker": "PD-L1",
+    "setting": "Peri-OP",
+    "n": 907,
+    "population": "Cisplatin-eligible MIBC (cT2–T4aN0M0) with ≥50% urothelial histology.",
+    "treatment": "Pembrolizumab + gemcitabine/cisplatin → pembrolizumab vs placebo + gemcitabine/cisplatin",
+    "tx": [
+      "ICI",
+      "ChT"
+    ],
+    "endpoints": [
+      [
+        "EFS (1°)",
+        "❌ Median 74.1 mo vs NR — not significant; CPS ≥10 HR 0.87, CPS <10 HR 0.94"
+      ],
+      [
+        "pCR",
+        "⚠️ 44.4% vs 35.8% — not formally tested (gated behind EFS)"
+      ],
+      [
+        "OS",
+        "❌ 60-mo 70.8% vs 70.9% — HR 1.00 (0.79–1.27)"
+      ]
+    ],
+    "takeaway": "Adding pembrolizumab to perioperative gemcitabine/cisplatin failed its primary EFS endpoint, with no OS benefit. After ENERGIZE, it is the second negative perioperative IO-chemotherapy trial, in contrast to NIAGARA, which raises the possibility that cisplatin performs better than carboplatin here.",
+    "url": "https://app.notion.com/434127970a6281b3b308c11efe4578c8"
+  },
+  {
+    "db": "early",
+    "name": "Nadofaragene firadenovec (CS-003)",
+    "year": 2021,
+    "phase": "III",
+    "cancer": "UC (NMIBC)",
+    "biomarker": null,
+    "setting": "Other",
+    "n": 98,
+    "population": "BCG-unresponsive high-risk NMIBC with CIS (± papillary tumours), ineligible for or declining radical cystectomy.",
+    "treatment": "Intravesical nadofaragene firadenovec-vncg (Adstiladrin) 75 mL q3mo (single arm, no comparator)",
+    "tx": [
+      "Others"
+    ],
+    "endpoints": [
+      [
+        "CR at 3 mo (1°)",
+        "✅ 53.4% (CIS cohort; 51% per FDA label)"
+      ],
+      [
+        "CR maintained ≥12 mo",
+        "46%"
+      ]
+    ],
+    "takeaway": "Intravesical gene therapy achieved a 51% complete-response rate at 3 months in BCG-unresponsive CIS, with 46% still in response at 12 months. The row records it as the first gene therapy approved here (FDA Dec 2022): outpatient, intravesical, with no systemic ICI exposure. Drawbacks are vector handling logistics and repeat dosing every 3 months.",
+    "url": "https://app.notion.com/433127970a628184941fea22b0c0348a"
+  },
+  {
+    "db": "early",
+    "name": "QUILT-3.032 (N-803 + BCG)",
+    "year": 2024,
+    "phase": "II",
+    "cancer": "UC (NMIBC)",
+    "biomarker": null,
+    "setting": "Other",
+    "n": 77,
+    "population": "BCG-unresponsive high-risk NMIBC with CIS (± papillary tumours), ineligible for or declining radical cystectomy.",
+    "treatment": "N-803 (nogapendekin alfa inbakicept, IL-15 superagonist) + intravesical BCG weekly ×6 (single arm, no comparator)",
+    "tx": [
+      "Others"
+    ],
+    "endpoints": [
+      [
+        "CR (1°)",
+        "✅ 62% (51–73)"
+      ],
+      [
+        "Durable CR",
+        "58% ≥12 mo; 40% ≥24 mo"
+      ]
+    ],
+    "takeaway": "Adding the IL-15 superagonist N-803 to BCG gave a 62% complete-response rate, with 40% still in response at 24 months — per the row, the most durable BCG-combination data to date, approved by the FDA in April 2024 (Anktiva). It depends on a concurrent BCG supply.",
+    "url": "https://app.notion.com/433127970a6281758ed7e82f5724e1c4"
+  },
+  {
+    "db": "early",
+    "name": "SWOG-8710 (INT-0080)",
+    "year": 2003,
+    "phase": "III",
+    "cancer": "UC (MIBC)",
+    "biomarker": null,
+    "setting": "Neoadjuvant",
+    "n": 317,
+    "population": "Cisplatin-eligible MIBC (cT2–T4a).",
+    "treatment": "Neoadjuvant MVAC ×3 → cystectomy vs cystectomy alone",
+    "tx": [
+      "ChT"
+    ],
+    "endpoints": [
+      [
+        "pCR (pT0)",
+        "✅ 38% vs 15%, p<0.001"
+      ],
+      [
+        "OS",
+        "❌ Median 77 vs 46 mo, p=0.06 — missed prespecified threshold"
+      ]
+    ],
+    "takeaway": "Neoadjuvant MVAC more than doubled the pT0 rate, and pT0 was independently associated with better OS — the first large randomized proof of concept for cisplatin-based NAC before cystectomy. The OS gain (77 vs 46 months) missed significance (p=0.06) in an underpowered trial, and classic MVAC has since been replaced by ddMVAC or GC.",
+    "url": "https://app.notion.com/434127970a6281dcbd8dfde49ea6e805"
+  },
+  {
+    "db": "early",
+    "name": "SunRISe-1 (TAR-200, cohort 2)",
+    "year": 2024,
+    "phase": "II",
+    "cancer": "UC (NMIBC)",
+    "biomarker": null,
+    "setting": "Other",
+    "n": 85,
+    "population": "BCG-unresponsive high-risk NMIBC with CIS (± papillary tumours), ineligible for or declining radical cystectomy.",
+    "treatment": "TAR-200 intravesical gemcitabine-releasing system monotherapy (single arm, no comparator)",
+    "tx": [
+      "ChT"
+    ],
+    "endpoints": [
+      [
+        "CR (1°)",
+        "✅ 82.4% (72.6–89.8)"
+      ]
+    ],
+    "takeaway": "TAR-200, a device that releases gemcitabine inside the bladder, achieved an 82.4% complete-response rate — the highest reported to date per the row — with no systemic ICI exposure. The row notes it was not yet FDA-approved (under priority review), so check for an approval update.",
+    "url": "https://app.notion.com/433127970a6281989579ea97b8339c3f"
+  },
+  {
+    "db": "early",
+    "name": "VESPER (GETUG-AFU V05)",
+    "year": 2021,
+    "phase": "III",
+    "cancer": "UC (MIBC)",
+    "biomarker": null,
+    "setting": "Neoadjuvant",
+    "n": 500,
+    "population": "Cisplatin-eligible MIBC; 88% treated neoadjuvantly (cT2–T4a N0–1) and 12% adjuvantly (pT3–4 and/or N+ after upfront cystectomy).",
+    "treatment": "Dose-dense MVAC ×6 (q2w with G-CSF) vs GC ×4 (q3w)",
+    "tx": [
+      "ChT"
+    ],
+    "endpoints": [
+      [
+        "3-yr PFS, overall (1°)",
+        "❌ 64% vs 56% — not formally significant"
+      ],
+      [
+        "3-yr PFS, neoadjuvant subgroup",
+        "✅ 66% vs 56% (prespecified)"
+      ],
+      [
+        "pCR (ypT0N0)",
+        "❌ 42% vs 36%, p=0.2"
+      ],
+      [
+        "Organ-confined response (<ypT3N0)",
+        "✅ 77% vs 63%, p=0.001"
+      ]
+    ],
+    "takeaway": "In the first randomized head-to-head of ddMVAC vs GC around surgery, ddMVAC improved 3-year PFS in the prespecified neoadjuvant subgroup, supporting it as the preferred regimen for patients who can tolerate it. However, the overall-cohort primary endpoint was not formally significant, and fewer patients completed ddMVAC (60% vs 84%), reflecting its greater toxicity.",
+    "url": "https://app.notion.com/434127970a62814385aef192ea08db26"
   }
 ]
