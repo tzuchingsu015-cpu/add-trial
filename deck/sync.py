@@ -71,12 +71,20 @@ def is_template(row):
     return norm(row.get("name") or "").lower().startswith("template for")
 
 
+def canonical_url(u):
+    """Notion's SQL results switched page links to the /p/<id> form. Cards and
+    the deck's star keys use the bare app.notion.com/<id> form, so fold the two
+    together; otherwise every row looks NEW and every card looks GONE."""
+    return (u or "").strip().replace("app.notion.com/p/", "app.notion.com/")
+
+
 def load_rows(path):
     data = json.loads(Path(path).read_text(encoding="utf-8"))
     out = {}
     for db in ("early", "met"):
         for row in data.get(db, []):
-            url = (row.get("url") or "").strip()
+            url = canonical_url(row.get("url"))
+            row["url"] = url
             if not url or is_template(row):
                 continue
             out[url] = (db, row)

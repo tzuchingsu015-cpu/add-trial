@@ -43,12 +43,12 @@ SELECT "Key Trials/Med" AS name, "Year" AS yr, "Phase" AS phase,
 FROM "collection://2a312797-0a62-81c7-82ef-000b4de44d4b" ORDER BY name
 ```
 
-Metastatic — note `Treatments` (plural) and the different endpoint columns:
+Metastatic — note the different endpoint columns:
 
 ```sql
 SELECT "Key Trials/Med" AS name, "Year" AS yr, "Phase" AS phase,
        "Cancer type" AS ca, "Biomarker" AS bm, "Line" AS line,
-       "Patient population" AS pop, "Drug/Control" AS arms, "Treatments" AS tx,
+       "Patient population" AS pop, "Drug/Control" AS arms, "Treatment" AS tx,
        "ORR (%)" AS orr, "DCR (%)" AS dcr, "PFS (month)" AS pfs,
        "mOS (month)" AS os, "HR (95% CI)" AS hr, "Key takeaway" AS takeaway, url
 FROM "collection://2a012797-0a62-81ff-b9bc-000b1334cb16" ORDER BY name
